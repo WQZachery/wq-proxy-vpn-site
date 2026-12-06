@@ -46,7 +46,7 @@ From “Add node” on the Nodes screen you can:
 
 - **Paste**: `ss://`, `vmess://`, `vless://`, `trojan://`, `hysteria2://`, `hy2://`, `tuic://`, `socks://` / `socks5://` share links, several lines at once; Base64-encoded subscription content and sing-box JSON (with outbounds) also work. When the import dialog opens, clipboard text containing `://` is pre-filled automatically.
 - **Add subscription**: enter an http(s) subscription URL; the app downloads it (5 MB limit), parses it and imports the nodes. You can refresh it manually later.
-- **Scan QR code** with the camera ==Unverified==.
+- **Scan QR code** with the camera.
 - **Read a QR code from a gallery image.**
 - **Add manually** in the editor.
 
