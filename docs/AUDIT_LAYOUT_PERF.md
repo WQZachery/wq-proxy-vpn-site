@@ -9,7 +9,7 @@
 | 线上域名 | `https://vpn.wqzachery.dpdns.org` | `wrangler.jsonc` → `routes: [{ pattern: "vpn.wqzachery.dpdns.org", custom_domain: true }]` |
 | Worker | `wq-proxy-vpn-site`（仅静态资源，无脚本/绑定） | `wrangler.jsonc` `name` + `assets.directory: ./dist` |
 | 预览 | `workers_dev: true`、`preview_urls: true` | `wrangler.jsonc` |
-| 构建 | Cloudflare Workers Builds ← GitHub `WQQZachery/wq-proxy-vpn-site`，生产分支 `main`；`npm ci && npm run build:prod`，部署 `npx wrangler deploy` | 任务书 / 仓库 `package.json` 脚本 |
+| 构建 | Cloudflare Workers Builds ← GitHub `WQZachery/wq-proxy-vpn-site`，生产分支 `main`；`npm ci && npm run build:prod`，部署 `npx wrangler deploy` | 任务书 / 仓库 `package.json` 脚本 |
 | 与个人站关系 | 独立仓库、独立 Worker，**不是** `wqzachery` 个人站仓库 | `wrangler.jsonc` 注释 |
 
 本分支只推送 `perf/layout-scroll`；非生产分支在 Workers Builds 中最多产生预览版本，不会影响 `vpn.wqzachery.dpdns.org`。

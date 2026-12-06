@@ -1,8 +1,8 @@
 {
   "_comment": "Hand-curated facts about the app, each verified against the app repository (see docs/TEST_REPORT.md for how). Release file data (names, sizes, SHA-256, URLs) is NOT here: it comes from data/releases.json.",
   "name": "WQ's Proxy VPN",
-  "repo": "https://github.com/WQQZachery/wq-s-vpn-proxy",
-  "repoSlug": "WQQZachery/wq-s-vpn-proxy",
+  "repo": "https://github.com/WQZachery/wq-proxy-vpn",
+  "repoSlug": "WQZachery/wq-proxy-vpn",
   "sourceRef": "v1.3.0",
   "appCommit": "d6ed8a52d157c576cfdb537904929de3b6ca9290",
   "appVersion": "1.3.0+6",

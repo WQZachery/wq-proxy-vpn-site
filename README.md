@@ -1,7 +1,7 @@
 # WQ's Proxy VPN — product website
 
 Bilingual (简体中文 / English) static website for the Android app
-[WQ's Proxy VPN](https://github.com/WQQZachery/wq-s-vpn-proxy), served by an **independent**
+[WQ's Proxy VPN](https://github.com/WQZachery/wq-proxy-vpn), served by an **independent**
 Cloudflare Worker named `wq-proxy-vpn-site` using Workers Static Assets.
 
 - No Worker script, no bindings, no Durable Objects, no databases, no secrets.

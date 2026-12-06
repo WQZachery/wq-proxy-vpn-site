@@ -16,7 +16,7 @@ import path from 'node:path';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'data', 'releases.json');
-const REPO = process.env.RELEASES_REPO || 'WQQZachery/wq-s-vpn-proxy';
+const REPO = process.env.RELEASES_REPO || 'WQZachery/wq-proxy-vpn';
 const API = `https://api.github.com/repos/${REPO}/releases?per_page=50`;
 const TIMEOUT_MS = Number(process.env.RELEASES_TIMEOUT_MS || 15000);
 

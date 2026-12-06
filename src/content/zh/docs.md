@@ -137,4 +137,4 @@ Hysteria2 / TUIC 基于 UDP，VPN 未开启时会显示「不适用」。「检�
 
 ## 如何反馈问题
 
-在 [GitHub Issues](https://github.com/WQQZachery/wq-s-vpn-proxy/issues) 提交。可以在应用「设置 → 导出日志（已脱敏）」复制日志，日志会隐藏订阅地址、密码、UUID、令牌等信息，但提交前仍建议自己检查一遍。
+在 [GitHub Issues](https://github.com/WQZachery/wq-proxy-vpn/issues) 提交。可以在应用「设置 → 导出日志（已脱敏）」复制日志，日志会隐藏订阅地址、密码、UUID、令牌等信息，但提交前仍建议自己检查一遍。

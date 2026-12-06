@@ -4,7 +4,7 @@
 
 ## 1. 仓库 / 分支 / 基线
 
-- 仓库：`WQQZachery/wq-proxy-vpn-site`（独立产品站，不是个人站仓库）
+- 仓库：`WQZachery/wq-proxy-vpn-site`（独立产品站，不是个人站仓库）
 - 基线：`main` @ `582c572`（当前线上 `vpn.wqzachery.dpdns.org`，Workers Builds 构建 #4 / 版本 `947a1a53`）
 - 分支：`perf/layout-scroll`（只推送分支；未合并、未 `wrangler deploy`、未改任何 Cloudflare 设置）
 - 部署链：见 `docs/AUDIT_LAYOUT_PERF.md` §1

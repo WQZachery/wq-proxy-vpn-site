@@ -139,4 +139,4 @@ Since 1.2.0, if the core has not started within 30 seconds it is stopped and the
 
 ## How to report a problem
 
-Open an issue on [GitHub Issues](https://github.com/WQQZachery/wq-s-vpn-proxy/issues). Settings → “Export logs (redacted)” copies the logs with subscription URLs, passwords, UUIDs and tokens hidden, but please review them yourself before posting.
+Open an issue on [GitHub Issues](https://github.com/WQZachery/wq-proxy-vpn/issues). Settings → “Export logs (redacted)” copies the logs with subscription URLs, passwords, UUIDs and tokens hidden, but please review them yourself before posting.

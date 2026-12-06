@@ -100,4 +100,4 @@ This website is static. It sets no cookies, loads no third-party analytics or fo
 
 # Changes and contact {#contact}
 
-If the way the app handles data changes, we will update this page and its “Last updated” date. If you have questions or find that this policy does not match what the app actually does, please open an issue on [GitHub Issues](https://github.com/WQQZachery/wq-s-vpn-proxy/issues).
+If the way the app handles data changes, we will update this page and its “Last updated” date. If you have questions or find that this policy does not match what the app actually does, please open an issue on [GitHub Issues](https://github.com/WQZachery/wq-proxy-vpn/issues).

@@ -100,4 +100,4 @@
 
 # 政策变更与联系方式 {#contact}
 
-应用的数据处理方式发生变化时，我们会更新本页并修改「最后更新」日期。如有疑问或发现本政策与应用实际行为不符，请在 [GitHub Issues](https://github.com/WQQZachery/wq-s-vpn-proxy/issues) 提交。
+应用的数据处理方式发生变化时，我们会更新本页并修改「最后更新」日期。如有疑问或发现本政策与应用实际行为不符，请在 [GitHub Issues](https://github.com/WQZachery/wq-proxy-vpn/issues) 提交。

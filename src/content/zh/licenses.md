@@ -8,9 +8,9 @@ WQ's Proxy VPN（原名 ProxyPilot Mobile），Copyright (C) 2026 Qian Wu。应�
 
 以上只是概括，具有法律效力的是许可证原文：
 
-- [LICENSE](https://github.com/WQQZachery/wq-s-vpn-proxy/blob/main/LICENSE)（版权与授权声明）
-- [COPYING](https://github.com/WQQZachery/wq-s-vpn-proxy/blob/main/COPYING)（GPL v3 全文）
-- [THIRD_PARTY_NOTICES.md](https://github.com/WQQZachery/wq-s-vpn-proxy/blob/main/THIRD_PARTY_NOTICES.md)（第三方组件声明）
+- [LICENSE](https://github.com/WQZachery/wq-proxy-vpn/blob/main/LICENSE)（版权与授权声明）
+- [COPYING](https://github.com/WQZachery/wq-proxy-vpn/blob/main/COPYING)（GPL v3 全文）
+- [THIRD_PARTY_NOTICES.md](https://github.com/WQZachery/wq-proxy-vpn/blob/main/THIRD_PARTY_NOTICES.md)（第三方组件声明）
 
 应用内「设置 → 关于 → 许可证」使用 Flutter 自带的许可证页面，列出 Flutter 工具链打包进 APK 的依赖许可证。
 
@@ -35,7 +35,7 @@ WQ's Proxy VPN（原名 ProxyPilot Mobile），Copyright (C) 2026 Qian Wu。应�
 APK 内的 `libbox.so` 由 sing-box **v1.14.3** 源码编译：
 
 - sing-box 源码：https://github.com/SagerNet/sing-box/tree/v1.14.3
-- 构建脚本：[scripts/build-libbox.sh](https://github.com/WQQZachery/wq-s-vpn-proxy/blob/v1.3.0/scripts/build-libbox.sh)（应用仓库，v1.3.0）
+- 构建脚本：[scripts/build-libbox.sh](https://github.com/WQZachery/wq-proxy-vpn/blob/v1.3.0/scripts/build-libbox.sh)（应用仓库，v1.3.0）
 - 构建参数：目标 `android/arm64`，`-androidapi 24`，tags `with_gvisor,with_quic,with_wireguard,with_utls,with_clash_api,badlinkname,tfogo_checklinkname0`；未编入 naive、tailscale、usbip、openvpn、openconnect。
 - **gomobile v0.1.13 补丁说明**：上游 gomobile 在 linux/arm64 主机上会因找不到对应的 NDK 预编译目录而中止。构建脚本复制 `github.com/sagernet/gomobile@v0.1.13` 源码，把 `cmd/gomobile/env.go` 中 `if runtime.GOOS == "darwin" {` 改为同时匹配 `linux`，让 linux 主机也使用 NDK 的 `linux-x86_64` 目录；在原构建环境中，该目录内的 clang / lld 已被环境脚本 `scripts/setup-system.sh` 替换为 Debian llvm-19 的包装程序。这一补丁只影响构建工具，不改变 sing-box 源码。
 

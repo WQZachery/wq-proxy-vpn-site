@@ -121,7 +121,7 @@ exit=0
 # negative test (dist/download.html edited by hand, then restored)
 [check] ERROR download.html: WQs-Proxy-VPN-1.3.0-arm64-v8a.apk: displayed SHA-256 differs
 [check] ERROR download.html: broken internal link: /privacyx
-[check] ERROR download.html: target=_blank without rel="noopener noreferrer": https://github.com/WQQZachery/wq-s-vpn-proxy/releases/tag/v1.3.0
+[check] ERROR download.html: target=_blank without rel="noopener noreferrer": https://github.com/WQZachery/wq-proxy-vpn/releases/tag/v1.3.0
 ```
 
 ```
@@ -184,7 +184,7 @@ now `tabindex="0"`), full-width punctuation in English release metadata, TOC num
 
 ## Release data verification (performed for the content, 2026-10-25)
 
-- GitHub API `GET /repos/WQQZachery/wq-s-vpn-proxy/releases`: v1.3.0, v1.1.0, v1.0.0, none draft or
+- GitHub API `GET /repos/WQZachery/wq-proxy-vpn/releases`: v1.3.0, v1.1.0, v1.0.0, none draft or
   prerelease; asset sizes 32,332,951 / 27,938,256 / 27,891,808 bytes with matching `sha256:` digests.
 - Local copies of all three APKs hash to the release digests; `apksigner verify --print-certs` gives
   signing certificates `2805576c…b6ef` (1.0.0), `43000125…0597` (1.1.0), `81081482…5cc6` (1.1.1–1.3.0).

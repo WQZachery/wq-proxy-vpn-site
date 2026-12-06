@@ -8,9 +8,9 @@ WQ's Proxy VPN (formerly ProxyPilot Mobile), Copyright (C) 2026 Qian Wu. The app
 
 This is only a summary; the license text itself is what is legally binding:
 
-- [LICENSE](https://github.com/WQQZachery/wq-s-vpn-proxy/blob/main/LICENSE) (copyright and license notice)
-- [COPYING](https://github.com/WQQZachery/wq-s-vpn-proxy/blob/main/COPYING) (full GPL v3 text)
-- [THIRD_PARTY_NOTICES.md](https://github.com/WQQZachery/wq-s-vpn-proxy/blob/main/THIRD_PARTY_NOTICES.md) (third-party notices)
+- [LICENSE](https://github.com/WQZachery/wq-proxy-vpn/blob/main/LICENSE) (copyright and license notice)
+- [COPYING](https://github.com/WQZachery/wq-proxy-vpn/blob/main/COPYING) (full GPL v3 text)
+- [THIRD_PARTY_NOTICES.md](https://github.com/WQZachery/wq-proxy-vpn/blob/main/THIRD_PARTY_NOTICES.md) (third-party notices)
 
 In the app, Settings → About → Licenses opens Flutter's built-in license page, which lists the dependency licenses the Flutter toolchain packages into the APK.
 
@@ -35,7 +35,7 @@ Parts of the TUN setup, interface enumeration and default-network monitoring in 
 The `libbox.so` inside the APK is compiled from sing-box **v1.14.3**:
 
 - sing-box source: https://github.com/SagerNet/sing-box/tree/v1.14.3
-- Build script: [scripts/build-libbox.sh](https://github.com/WQQZachery/wq-s-vpn-proxy/blob/v1.3.0/scripts/build-libbox.sh) (app repository, v1.3.0)
+- Build script: [scripts/build-libbox.sh](https://github.com/WQZachery/wq-proxy-vpn/blob/v1.3.0/scripts/build-libbox.sh) (app repository, v1.3.0)
 - Build parameters: target `android/arm64`, `-androidapi 24`, tags `with_gvisor,with_quic,with_wireguard,with_utls,with_clash_api,badlinkname,tfogo_checklinkname0`; naive, tailscale, usbip, openvpn and openconnect are not included.
 - **gomobile v0.1.13 patch**: upstream gomobile aborts on linux/arm64 hosts because it cannot find a matching NDK prebuilt directory. The build script copies the `github.com/sagernet/gomobile@v0.1.13` source and changes `if runtime.GOOS == "darwin" {` in `cmd/gomobile/env.go` to also match `linux`, so Linux hosts use the NDK's `linux-x86_64` directory; in the original build environment the clang / lld in that directory had been replaced with Debian llvm-19 wrappers by the environment script `scripts/setup-system.sh`. The patch only affects the build tool, not the sing-box source.
 
